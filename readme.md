@@ -99,20 +99,3 @@ This will:
 
 ---
 
-## 🧰 Extending for MLOps
-
-This logger supports contextual fields like:
-
-- `model_name`
-- `model_version`
-- `latency_ms`
-- `accuracy`
-- `request_id`
-
-You can easily integrate this into:
-
-- **Model inference services**
-- **Pipeline orchestration logs**
-- **Monitoring dashboards**
-
----
